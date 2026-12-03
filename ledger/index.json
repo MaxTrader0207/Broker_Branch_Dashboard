@@ -127,5 +127,15 @@
 "ver": "V1.9-liq300",
 "sig": "d3e2cca9",
 "final": false
+},
+"2026-12-03": {
+"at": "2026-12-04 01:15",
+"cov": 5,
+"nbr": 5,
+"n": 299,
+"pcov": 0.987,
+"ver": "V1.9-liq300",
+"sig": "d3e2cca9",
+"final": false
 }
 }
