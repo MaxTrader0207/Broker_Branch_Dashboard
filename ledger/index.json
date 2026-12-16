@@ -39,7 +39,7 @@
 "pcov": 0.999,
 "ver": "V1.9-liq300",
 "sig": "d3e2cca9",
-"final": false,
+"final": true,
 "late": false
 },
 "2026-11-18": {
@@ -226,7 +226,8 @@
 "pcov": 0.999,
 "ver": "V1.9-liq300",
 "sig": "d3e2cca9",
-"final": false
+"final": false,
+"late": true
 },
 "2026-12-15": {
 "at": "2026-12-15 19:55",
@@ -234,6 +235,17 @@
 "nbr": 5,
 "n": 299,
 "pcov": 0.983,
+"ver": "V1.9-liq300",
+"sig": "d3e2cca9",
+"final": false,
+"late": false
+},
+"2026-12-16": {
+"at": "2026-12-17 06:34",
+"cov": 5,
+"nbr": 5,
+"n": 297,
+"pcov": 0.999,
 "ver": "V1.9-liq300",
 "sig": "d3e2cca9",
 "final": false,
