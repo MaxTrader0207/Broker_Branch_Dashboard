@@ -50,7 +50,7 @@
 "pcov": 0.999,
 "ver": "V1.9-liq300",
 "sig": "d3e2cca9",
-"final": false,
+"final": true,
 "late": false
 },
 "2026-11-19": {
@@ -246,6 +246,17 @@
 "nbr": 5,
 "n": 297,
 "pcov": 0.999,
+"ver": "V1.9-liq300",
+"sig": "d3e2cca9",
+"final": false,
+"late": false
+},
+"2026-12-17": {
+"at": "2026-12-18 03:36",
+"cov": 5,
+"nbr": 5,
+"n": 297,
+"pcov": 0.988,
 "ver": "V1.9-liq300",
 "sig": "d3e2cca9",
 "final": false,
